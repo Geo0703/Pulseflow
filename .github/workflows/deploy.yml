@@ -2,7 +2,7 @@ name: Deploy PulseFlow para GitHub Pages
 
 on:
   push:
-    branches: ["master", "main"]
+    branches: ["master", "main", "develop"]
   workflow_dispatch:
 
 permissions:
